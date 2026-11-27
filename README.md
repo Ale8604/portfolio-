@@ -1,16 +1,33 @@
-<h1>Folder structuring</h1>
+# Portafolio · Alejandro Sotelo
 
-The best way to structure this project was to create a folder called "Components" and inside it create child folders that will contain the components and their respective css files to style the components.
-<div>
-    <img src="./src/carpetas.png" alt="Carpetas" style="margin: auto;">
-</div>
+Portafolio personal: desarrollador Full-Stack con enfoque en Cloud y DevOps.
 
- 
+## Tecnologías
 
-# PAGE
+- React 18 + Vite
+- CSS propio (sin frameworks), con variables de diseño en `src/styles/global.css`
+- react-icons y EmailJS para el formulario de contacto
 
-The "PAGE" folder will contain the components that the routes that will be handled in the project for the page jumps to make the navigation of the page more fluid and not have the problem of reloading the web page constantly. 
+## Correrlo en local
 
- <div>
-    <img src="./src/PAGE.png" alt="Carpetas" style="margin: auto;">
-</div>
+```bash
+npm install
+npm run dev       # http://localhost:3300
+npm run build     # versión de producción en /dist
+npm run preview   # sirve /dist para revisarla
+```
+
+## Estructura
+
+```
+src/
+├── components/   # Navbar, Hero, Marquee, About, Projects, Stack, Contact, Footer
+├── data/
+│   ├── projects.js   # lista de proyectos (agregar o editar aquí)
+│   └── profile.js    # nombre, redes, stack y credenciales públicas de EmailJS
+├── hooks/        # useReveal (entrada al hacer scroll) y useSpotlight (luz que sigue al mouse)
+├── assets/       # capturas de los proyectos
+└── styles/       # estilos globales
+```
+
+Para agregar un proyecto basta con sumar un objeto en `src/data/projects.js`.
