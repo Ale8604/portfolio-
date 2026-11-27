@@ -1,6 +1,6 @@
 import deezer from "../assets/projects/deezer.webp";
 import wheelOfDoom from "../assets/projects/wheel-of-doom.webp";
-import cryptos from "../assets/projects/cryptos.webp";
+import cryptos from "../assets/projects/cryptos.png";
 import sabujcha from "../assets/projects/sabujcha.webp";
 import ainoaCaps from "../assets/projects/ainoa-caps.webp";
 import blablaStore from "../assets/projects/blabla-store.webp";
