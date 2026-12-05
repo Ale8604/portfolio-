@@ -95,19 +95,16 @@ export default function Contact() {
   const left = MAX - values.message.length;
 
   return (
-    <section id="contacto" className="section contact-section">
-      <div className="contact__glow" aria-hidden="true" />
-      <div className="container contact">
+    <footer id="contacto" className="closing">
+      <div className="wrap">
+      <div className="contact">
         <div className="contact__intro">
-          <p className="section__kicker reveal">04 — Contacto</p>
-          <h2 className="contact__title reveal">
-            ¿Construimos <span className="gradient-text">algo juntos?</span>
-          </h2>
-          <p className="reveal">
-            Cuéntame qué quieres construir o automatizar. También puedes escribirme solo para
-            saludar; respondo a todos los mensajes.
+          <h2 className="contact__title">Contacto para proyectos y empleo</h2>
+          <p>
+            Cuéntame qué quieres construir o automatizar, o qué puesto tienes en mente. El
+            mensaje llega directo a mi correo y respondo a todos.
           </p>
-          <ul className="contact__social reveal">
+          <ul className="contact__social">
             <li>
               <a href={profile.github} target="_blank" rel="noreferrer">
                 <FiGithub aria-hidden="true" /> github.com/Ale8604
@@ -126,7 +123,7 @@ export default function Contact() {
           </ul>
         </div>
 
-        <div className="card spot form-card reveal">
+        <div className="form-card">
           {status === "sent" ? (
             <div className="form-done" role="status" aria-live="polite">
               <span className="form-done__icon"><FiCheck aria-hidden="true" /></span>
@@ -147,7 +144,7 @@ export default function Contact() {
               </div>
 
               <fieldset className="topics">
-                <legend>¿Sobre qué quieres hablar?</legend>
+                <legend>Tema</legend>
                 <div className="topics__list">
                   {TOPICS.map((t) => (
                     <label key={t} className={`topic ${values.topic === t ? "is-active" : ""}`}>
@@ -173,7 +170,7 @@ export default function Contact() {
                       id="c-name"
                       type="text"
                       autoComplete="name"
-                      placeholder="¿Cómo te llamas?"
+                      placeholder="Tu nombre"
                       value={values.name}
                       onChange={set("name")}
                       onBlur={blur("name")}
@@ -215,7 +212,7 @@ export default function Contact() {
                 <textarea
                   id="c-message"
                   rows="5"
-                  placeholder="¿Qué quieres construir? Cuéntame la idea, los plazos o cualquier detalle útil."
+                  placeholder="La idea, los plazos o el puesto, con el detalle que tengas."
                   value={values.message}
                   onChange={set("message")}
                   onBlur={blur("message")}
@@ -245,7 +242,7 @@ export default function Contact() {
                 {status === "sending" ? (
                   <><span className="spinner" aria-hidden="true" /> Enviando…</>
                 ) : (
-                  <>Enviar mensaje <FiSend aria-hidden="true" /></>
+                  <>Enviar un mensaje <FiSend aria-hidden="true" /></>
                 )}
               </button>
               <p className="form__note">Tu borrador se guarda en este navegador mientras escribes.</p>
@@ -253,6 +250,11 @@ export default function Contact() {
           )}
         </div>
       </div>
-    </section>
+      <div className="legal">
+        <p>© {new Date().getFullYear()} {profile.name} · Full-Stack y Cloud/DevOps</p>
+        <p>Hecho con React, Vite y Three.js</p>
+      </div>
+      </div>
+    </footer>
   );
 }

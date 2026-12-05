@@ -1,0 +1,552 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-28T16:01:42+00:00",
+  "title": "Design System: Alejandro Sotelo — Portafolio",
+  "extensions": {
+    "colorMeta": {
+      "signal": {
+        "role": "primary",
+        "displayName": "Naranja de señal",
+        "canonical": "#b93d12",
+        "tonalRamp": [
+          "oklch(15% 0.087 37)",
+          "oklch(26% 0.112 37)",
+          "oklch(37% 0.136 37)",
+          "oklch(48% 0.161 37)",
+          "oklch(59% 0.168 37)",
+          "oklch(70% 0.143 37)",
+          "oklch(82% 0.116 37)",
+          "oklch(95% 0.087 37)"
+        ]
+      },
+      "signal-deep": {
+        "role": "primary",
+        "displayName": "Señal profunda",
+        "canonical": "#a3340f",
+        "tonalRamp": [
+          "oklch(15% 0.075 37)",
+          "oklch(26% 0.097 37)",
+          "oklch(37% 0.118 37)",
+          "oklch(48% 0.139 37)",
+          "oklch(59% 0.145 37)",
+          "oklch(70% 0.124 37)",
+          "oklch(82% 0.100 37)",
+          "oklch(95% 0.075 37)"
+        ]
+      },
+      "signal-light": {
+        "role": "primary",
+        "displayName": "Señal clara",
+        "canonical": "#f08a5d",
+        "tonalRamp": [
+          "oklch(15% 0.068 44)",
+          "oklch(26% 0.087 44)",
+          "oklch(37% 0.107 44)",
+          "oklch(48% 0.126 44)",
+          "oklch(59% 0.131 44)",
+          "oklch(70% 0.112 44)",
+          "oklch(82% 0.091 44)",
+          "oklch(95% 0.068 44)"
+        ]
+      },
+      "sand": {
+        "role": "secondary",
+        "displayName": "Arena (Interfaz)",
+        "canonical": "#d6b47c",
+        "tonalRamp": [
+          "oklch(15% 0.041 80)",
+          "oklch(26% 0.052 80)",
+          "oklch(37% 0.064 80)",
+          "oklch(48% 0.075 80)",
+          "oklch(59% 0.079 80)",
+          "oklch(70% 0.067 80)",
+          "oklch(82% 0.054 80)",
+          "oklch(95% 0.041 80)"
+        ]
+      },
+      "clay": {
+        "role": "secondary",
+        "displayName": "Arcilla (API)",
+        "canonical": "#a5603d",
+        "tonalRamp": [
+          "oklch(15% 0.050 47)",
+          "oklch(26% 0.065 47)",
+          "oklch(37% 0.079 47)",
+          "oklch(48% 0.093 47)",
+          "oklch(59% 0.097 47)",
+          "oklch(70% 0.083 47)",
+          "oklch(82% 0.067 47)",
+          "oklch(95% 0.050 47)"
+        ]
+      },
+      "slate": {
+        "role": "secondary",
+        "displayName": "Pizarra (Datos)",
+        "canonical": "#6b787c",
+        "tonalRamp": [
+          "oklch(15% 0.008 218)",
+          "oklch(26% 0.011 218)",
+          "oklch(37% 0.013 218)",
+          "oklch(48% 0.015 218)",
+          "oklch(59% 0.016 218)",
+          "oklch(70% 0.014 218)",
+          "oklch(82% 0.011 218)",
+          "oklch(95% 0.008 218)"
+        ]
+      },
+      "basalt": {
+        "role": "secondary",
+        "displayName": "Basalto (Nube)",
+        "canonical": "#2b2f31",
+        "tonalRamp": [
+          "oklch(15% 0.003 229)",
+          "oklch(26% 0.004 229)",
+          "oklch(37% 0.005 229)",
+          "oklch(48% 0.006 229)",
+          "oklch(59% 0.006 229)",
+          "oklch(70% 0.005 229)",
+          "oklch(82% 0.004 229)",
+          "oklch(95% 0.003 229)"
+        ]
+      },
+      "ground-sand": {
+        "role": "tertiary",
+        "displayName": "Suelo arena",
+        "canonical": "#e8dabd",
+        "tonalRamp": [
+          "oklch(15% 0.020 85)",
+          "oklch(26% 0.026 85)",
+          "oklch(37% 0.032 85)",
+          "oklch(48% 0.038 85)",
+          "oklch(59% 0.039 85)",
+          "oklch(70% 0.034 85)",
+          "oklch(82% 0.027 85)",
+          "oklch(95% 0.020 85)"
+        ]
+      },
+      "ground-clay": {
+        "role": "tertiary",
+        "displayName": "Suelo arcilla",
+        "canonical": "#eadbc8",
+        "tonalRamp": [
+          "oklch(15% 0.015 74)",
+          "oklch(26% 0.019 74)",
+          "oklch(37% 0.023 74)",
+          "oklch(48% 0.028 74)",
+          "oklch(59% 0.029 74)",
+          "oklch(70% 0.025 74)",
+          "oklch(82% 0.020 74)",
+          "oklch(95% 0.015 74)"
+        ]
+      },
+      "ground-slate": {
+        "role": "tertiary",
+        "displayName": "Suelo pizarra",
+        "canonical": "#384043",
+        "tonalRamp": [
+          "oklch(15% 0.006 222)",
+          "oklch(26% 0.007 222)",
+          "oklch(37% 0.009 222)",
+          "oklch(48% 0.011 222)",
+          "oklch(59% 0.011 222)",
+          "oklch(70% 0.010 222)",
+          "oklch(82% 0.008 222)",
+          "oklch(95% 0.006 222)"
+        ]
+      },
+      "ground-basalt": {
+        "role": "tertiary",
+        "displayName": "Suelo basalto",
+        "canonical": "#1d2021",
+        "tonalRamp": [
+          "oklch(15% 0.002 220)",
+          "oklch(26% 0.003 220)",
+          "oklch(37% 0.004 220)",
+          "oklch(48% 0.004 220)",
+          "oklch(59% 0.005 220)",
+          "oklch(70% 0.004 220)",
+          "oklch(82% 0.003 220)",
+          "oklch(95% 0.002 220)"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Papel de levantamiento",
+        "canonical": "#efe7d6",
+        "tonalRamp": [
+          "oklch(15% 0.012 86)",
+          "oklch(26% 0.015 86)",
+          "oklch(37% 0.019 86)",
+          "oklch(48% 0.022 86)",
+          "oklch(59% 0.023 86)",
+          "oklch(70% 0.020 86)",
+          "oklch(82% 0.016 86)",
+          "oklch(95% 0.012 86)"
+        ]
+      },
+      "paper-hi": {
+        "role": "neutral",
+        "displayName": "Papel alto",
+        "canonical": "#f7f2e8",
+        "tonalRamp": [
+          "oklch(15% 0.007 85)",
+          "oklch(26% 0.009 85)",
+          "oklch(37% 0.011 85)",
+          "oklch(48% 0.013 85)",
+          "oklch(59% 0.014 85)",
+          "oklch(70% 0.012 85)",
+          "oklch(82% 0.009 85)",
+          "oklch(95% 0.007 85)"
+        ]
+      },
+      "paper-field": {
+        "role": "neutral",
+        "displayName": "Papel de campo",
+        "canonical": "#fbf8f1",
+        "tonalRamp": [
+          "oklch(15% 0.005 87)",
+          "oklch(26% 0.006 87)",
+          "oklch(37% 0.008 87)",
+          "oklch(48% 0.009 87)",
+          "oklch(59% 0.009 87)",
+          "oklch(70% 0.008 87)",
+          "oklch(82% 0.006 87)",
+          "oklch(95% 0.005 87)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Tinta basalto",
+        "canonical": "#26292b",
+        "tonalRamp": [
+          "oklch(15% 0.003 237)",
+          "oklch(26% 0.004 237)",
+          "oklch(37% 0.004 237)",
+          "oklch(48% 0.005 237)",
+          "oklch(59% 0.005 237)",
+          "oklch(70% 0.005 237)",
+          "oklch(82% 0.004 237)",
+          "oklch(95% 0.003 237)"
+        ]
+      },
+      "ink-soft": {
+        "role": "neutral",
+        "displayName": "Tinta suave",
+        "canonical": "#55534d",
+        "tonalRamp": [
+          "oklch(15% 0.005 92)",
+          "oklch(26% 0.006 92)",
+          "oklch(37% 0.008 92)",
+          "oklch(48% 0.009 92)",
+          "oklch(59% 0.009 92)",
+          "oklch(70% 0.008 92)",
+          "oklch(82% 0.007 92)",
+          "oklch(95% 0.005 92)"
+        ]
+      },
+      "on-dark": {
+        "role": "neutral",
+        "displayName": "Sobre oscuro",
+        "canonical": "#efe7d6",
+        "tonalRamp": [
+          "oklch(15% 0.012 86)",
+          "oklch(26% 0.015 86)",
+          "oklch(37% 0.019 86)",
+          "oklch(48% 0.022 86)",
+          "oklch(59% 0.023 86)",
+          "oklch(70% 0.020 86)",
+          "oklch(82% 0.016 86)",
+          "oklch(95% 0.012 86)"
+        ]
+      },
+      "on-dark-soft": {
+        "role": "neutral",
+        "displayName": "Sobre oscuro suave",
+        "canonical": "#c9c1b1",
+        "tonalRamp": [
+          "oklch(15% 0.012 85)",
+          "oklch(26% 0.015 85)",
+          "oklch(37% 0.018 85)",
+          "oklch(48% 0.022 85)",
+          "oklch(59% 0.023 85)",
+          "oklch(70% 0.019 85)",
+          "oklch(82% 0.016 85)",
+          "oklch(95% 0.012 85)"
+        ]
+      },
+      "ok": {
+        "role": "neutral",
+        "displayName": "Correcto",
+        "canonical": "#3f7d4a",
+        "tonalRamp": [
+          "oklch(15% 0.050 148)",
+          "oklch(26% 0.064 148)",
+          "oklch(37% 0.079 148)",
+          "oklch(48% 0.093 148)",
+          "oklch(59% 0.097 148)",
+          "oklch(70% 0.083 148)",
+          "oklch(82% 0.067 148)",
+          "oklch(95% 0.050 148)"
+        ]
+      },
+      "error": {
+        "role": "neutral",
+        "displayName": "Error",
+        "canonical": "#b3261e",
+        "tonalRamp": [
+          "oklch(15% 0.088 29)",
+          "oklch(26% 0.113 29)",
+          "oklch(37% 0.137 29)",
+          "oklch(48% 0.162 29)",
+          "oklch(59% 0.169 29)",
+          "oklch(70% 0.144 29)",
+          "oklch(82% 0.117 29)",
+          "oklch(95% 0.088 29)"
+        ]
+      },
+      "ink-line": {
+        "role": "neutral",
+        "displayName": "Línea de tinta",
+        "canonical": "rgba(38, 41, 43, 0.18)"
+      },
+      "on-dark-line": {
+        "role": "neutral",
+        "displayName": "Línea sobre oscuro",
+        "canonical": "rgba(239, 231, 214, 0.22)"
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Solo el nombre del hero (y la voz del titular de contacto)."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Títulos de sección como frase completa."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Títulos de proyecto y bloques."
+      },
+      "lede": {
+        "displayName": "Lede",
+        "purpose": "Tesis del hero y frase grande de Sobre mí."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Texto corrido a 44–60ch."
+      },
+      "ui": {
+        "displayName": "UI",
+        "purpose": "Botones y enlaces de acción."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Rótulos en mayúsculas de ficha, cajetín, testigo, medidor y metadatos; siempre Public Sans."
+      },
+      "scale": {
+        "displayName": "Scale",
+        "purpose": "Profundidades, años y contadores con cifras tabulares."
+      },
+      "mono": {
+        "displayName": "Mono",
+        "purpose": "Solo portadas de código."
+      }
+    },
+    "shadows": [
+      {
+        "name": "active-underline",
+        "value": "inset 0 -2px 0 var(--signal)",
+        "purpose": "Enlace de navegación activo (escritorio). No es elevación."
+      },
+      {
+        "name": "field-focus-ring",
+        "value": "0 0 0 3px rgba(185, 61, 18, 0.28)",
+        "purpose": "Anillo de foco de campos de formulario."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(0.23, 1, 0.32, 1)",
+        "purpose": "Curva única del sistema (--ease) para presión, sedimentación y perforación."
+      },
+      {
+        "name": "press",
+        "value": "transform 160ms var(--ease); scale(0.97)",
+        "purpose": "Respuesta táctil de botones, enlaces y chips."
+      },
+      {
+        "name": "state-fade",
+        "value": "200ms ease",
+        "purpose": "Cambios de color, fondo y borde en hover."
+      },
+      {
+        "name": "deposit",
+        "value": "clip-path inset(100% 0 0 0) → 0, 700ms var(--ease), escalonado 120ms",
+        "purpose": "Bandas de la columna del hero, una vez al cargar."
+      },
+      {
+        "name": "settle",
+        "value": "opacity 0 + translateY(6px) → reposo, 600ms var(--ease)",
+        "purpose": "Leyendas del hero e icono de envío exitoso."
+      },
+      {
+        "name": "drill",
+        "value": "clip-path inset(0 100% 0 0) → 0, 600ms var(--ease), escalonado 110ms",
+        "purpose": "Capas del testigo al entrar en pantalla (umbral 0.35, una vez)."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "prefers-reduced-motion: reduce → duraciones 0.01ms",
+        "purpose": "Anula todo movimiento y muestra los testigos completos."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "gauge",
+        "value": "1100px"
+      },
+      {
+        "name": "single-column",
+        "value": "1020px"
+      },
+      {
+        "name": "mobile-nav",
+        "value": "800px"
+      },
+      {
+        "name": "narrow",
+        "value": "480px"
+      }
+    ],
+    "lithology": {
+      "litho-interfaz": "puntos (Interfaz, sobre sand)",
+      "litho-api": "rayas discontinuas (API, sobre clay)",
+      "litho-datos": "líneas horizontales (Datos, sobre slate)",
+      "litho-nube": "uves (Nube, sobre basalt)"
+    }
+  },
+  "components": [
+    {
+      "name": "Botón de señal",
+      "kind": "button",
+      "refersTo": "button-signal",
+      "description": "Acción principal; una por vista.",
+      "html": "<button class=\"ds-btn-signal\">Ver proyectos <svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"12\" y1=\"5\" x2=\"12\" y2=\"19\"/><polyline points=\"19 12 12 19 5 12\"/></svg></button>",
+      "css": ".ds-btn-signal{display:inline-flex;align-items:center;gap:10px;padding:14px 22px;border:1.5px solid transparent;border-radius:var(--r,4px);background:var(--signal,#b93d12);color:var(--paper-hi,#f7f2e8);font:700 16px/1 var(--font-display,'Archivo',sans-serif);letter-spacing:.005em;cursor:pointer;transition:transform 160ms cubic-bezier(.23,1,.32,1),background-color 200ms ease}.ds-btn-signal svg{transition:transform 200ms cubic-bezier(.23,1,.32,1)}.ds-btn-signal:hover{background:var(--signal-deep,#a3340f)}.ds-btn-signal:hover svg{transform:translateY(2px)}.ds-btn-signal:active{transform:scale(.97)}.ds-btn-signal:focus-visible{outline:2px solid var(--signal,#b93d12);outline-offset:3px}"
+    },
+    {
+      "name": "Botón de tinta",
+      "kind": "button",
+      "refersTo": "button-ink",
+      "description": "Acción secundaria con contorno del color del texto.",
+      "html": "<button class=\"ds-btn-ink\">Hablemos</button>",
+      "css": ".ds-btn-ink{display:inline-flex;align-items:center;padding:14px 22px;border:1.5px solid currentColor;border-radius:var(--r,4px);background:transparent;color:var(--ink,#26292b);font:700 16px/1 var(--font-display,'Archivo',sans-serif);cursor:pointer;transition:transform 160ms cubic-bezier(.23,1,.32,1),background-color 200ms ease,color 200ms ease,border-color 200ms ease}.ds-btn-ink:hover{background:var(--ink,#26292b);border-color:var(--ink,#26292b);color:var(--paper,#efe7d6)}.ds-btn-ink:active{transform:scale(.97)}.ds-btn-ink:focus-visible{outline:2px solid var(--signal,#b93d12);outline-offset:3px}"
+    },
+    {
+      "name": "Campo de texto",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Campo del formulario de contacto sobre papel de campo.",
+      "html": "<label class=\"ds-field\"><span>Correo</span><input type=\"email\" placeholder=\"tu@correo.com\"></label>",
+      "css": ".ds-field{display:grid;gap:8px;font:600 15px/1.4 var(--font-sans,'Public Sans',sans-serif);color:var(--ink,#26292b)}.ds-field input{padding:13px 14px;background:var(--paper-field,#fbf8f1);border:1.5px solid rgba(38,41,43,.35);border-radius:var(--r,4px);color:var(--ink,#26292b);font:400 16px/1.5 var(--font-sans,'Public Sans',sans-serif);transition:border-color 200ms ease,box-shadow 200ms ease}.ds-field input::placeholder{color:#6f6b62}.ds-field input:hover{border-color:var(--ink,#26292b)}.ds-field input:focus{outline:none;border-color:var(--ink,#26292b);box-shadow:0 0 0 3px rgba(200,67,23,.28)}"
+    },
+    {
+      "name": "Navegación",
+      "kind": "nav",
+      "refersTo": "",
+      "description": "Barra fija en papel con marca de sedimentos y enlace activo subrayado en señal.",
+      "html": "<nav class=\"ds-nav\"><a class=\"ds-nav__brand\" href=\"#\"><span class=\"ds-nav__mark\"><i></i><i></i><i></i><i></i></span>Alejandro Sotelo</a><a href=\"#\" class=\"is-active\">Proyectos</a><a href=\"#\">Stack</a><a href=\"#\">Contacto</a></nav>",
+      "css": ".ds-nav{display:flex;align-items:center;gap:4px;height:68px;padding:0 24px;background:var(--paper,#efe7d6);border-bottom:1.5px solid var(--ink,#26292b)}.ds-nav__brand{display:flex;align-items:center;gap:12px;margin-right:auto;font:700 17px/1 var(--font-display,'Archivo',sans-serif);color:var(--ink,#26292b);text-decoration:none}.ds-nav__mark{display:grid;gap:2px;width:22px}.ds-nav__mark i{height:4px;display:block}.ds-nav__mark i:nth-child(1){background:var(--sand,#d6b47c)}.ds-nav__mark i:nth-child(2){background:var(--clay,#a5603d)}.ds-nav__mark i:nth-child(3){background:var(--slate,#6b787c)}.ds-nav__mark i:nth-child(4){background:var(--basalt,#2b2f31)}.ds-nav a:not(.ds-nav__brand){padding:8px 12px;font:600 15px/1 var(--font-sans,'Public Sans',sans-serif);color:var(--ink-soft,#55534d);text-decoration:none;transition:color 200ms ease}.ds-nav a:not(.ds-nav__brand):hover{color:var(--ink,#26292b)}.ds-nav a.is-active{color:var(--ink,#26292b);box-shadow:inset 0 -2px 0 var(--signal,#b93d12)}.ds-nav a:focus-visible{outline:2px solid var(--signal,#b93d12);outline-offset:3px}"
+    },
+    {
+      "name": "Chip de tema",
+      "kind": "chip",
+      "refersTo": "topic-chip",
+      "description": "Selección de tema en el formulario; activo relleno de tinta.",
+      "html": "<div style=\"display:flex;gap:8px\"><button class=\"ds-topic is-active\">Tienda en línea</button><button class=\"ds-topic\">Infraestructura</button></div>",
+      "css": ".ds-topic{padding:9px 14px;border:1.5px solid var(--ink-line,rgba(38,41,43,.18));border-radius:var(--r,4px);background:transparent;color:var(--ink,#26292b);font:600 14px/1 var(--font-sans,'Public Sans',sans-serif);cursor:pointer;transition:background-color 200ms ease,border-color 200ms ease,color 200ms ease,transform 160ms cubic-bezier(.23,1,.32,1)}.ds-topic:hover{border-color:var(--ink,#26292b)}.ds-topic.is-active{background:var(--ink,#26292b);border-color:var(--ink,#26292b);color:var(--paper,#efe7d6)}.ds-topic:active{transform:scale(.97)}.ds-topic:focus-visible{outline:2px solid var(--signal,#b93d12);outline-offset:3px}"
+    },
+    {
+      "name": "Tarjeta de proyecto",
+      "kind": "card",
+      "refersTo": "project-card",
+      "description": "Capa de papel alto con borde de tinta, metadatos en mayúsculas y enlaces.",
+      "html": "<article class=\"ds-card\"><div class=\"ds-card__cover\"></div><div class=\"ds-card__body\"><h3>BlaBla Store</h3><p class=\"ds-card__meta\">Testigo 01 / Full-Stack / 2025</p><p>Tienda en línea en producción.</p><a class=\"ds-link\" href=\"#\">Ver en vivo</a></div></article>",
+      "css": ".ds-card{max-width:420px;background:var(--paper-hi,#f7f2e8);border:1.5px solid var(--ink,#26292b);border-radius:var(--r,4px);overflow:hidden;color:var(--ink,#26292b);font:400 16.5px/1.6 var(--font-sans,'Public Sans',sans-serif)}.ds-card__cover{aspect-ratio:16/9;border-bottom:1.5px solid var(--ink,#26292b);background:var(--litho-nube) var(--basalt,#2b2f31)}.ds-card__body{padding:28px 30px 30px}.ds-card h3{margin:0 0 10px;font:800 28px/1.05 var(--font-display,'Archivo',sans-serif);letter-spacing:-.025em}.ds-card__meta{margin:0 0 16px;font:700 12px/1.4 var(--font-sans,'Public Sans',sans-serif);letter-spacing:.06em;text-transform:uppercase;color:var(--ink-soft,#55534d)}.ds-link{display:inline-flex;padding:10px 14px;border:1.5px solid var(--signal,#b93d12);border-radius:var(--r,4px);background:var(--signal,#b93d12);color:var(--paper-hi,#f7f2e8);font:700 14px/1 var(--font-display,'Archivo',sans-serif);text-decoration:none;transition:background-color 200ms ease}.ds-link:hover{background:var(--signal-deep,#a3340f);border-color:var(--signal-deep,#a3340f)}.ds-link:focus-visible{outline:2px solid var(--signal,#b93d12);outline-offset:3px}"
+    },
+    {
+      "name": "Testigo de perforación",
+      "kind": "custom",
+      "refersTo": "core",
+      "description": "Barra de cuatro capas: qué partes del stack atraviesa un proyecto; las ausentes, en tinta suave.",
+      "html": "<div class=\"ds-core\"><span class=\"ds-core__seg litho-interfaz\"><span>Interfaz</span></span><span class=\"ds-core__seg litho-api\"><span>API</span></span><span class=\"ds-core__seg is-empty\"><span>Datos</span></span><span class=\"ds-core__seg litho-nube\"><span>Nube</span></span></div>",
+      "css": ".ds-core{display:grid;grid-template-columns:repeat(4,1fr);height:36px;max-width:420px;border:1.5px solid var(--ink,#26292b);border-radius:2px}.ds-core__seg{display:grid;place-items:center;border-left:1px solid var(--ink,#26292b)}.ds-core__seg:first-child{border-left:0}.ds-core__seg.litho-interfaz{background:var(--litho-interfaz) var(--sand,#d6b47c)}.ds-core__seg.litho-api{background:var(--litho-api) var(--clay,#a5603d)}.ds-core__seg.litho-nube{background:var(--litho-nube) var(--basalt,#2b2f31)}.ds-core__seg>span{padding:3px 6px;background:var(--paper-hi,#f7f2e8);border-radius:2px;color:var(--ink,#26292b);font:700 11px/1 var(--font-sans,'Public Sans',sans-serif);letter-spacing:.06em;text-transform:uppercase}.ds-core__seg.is-empty{background:var(--paper-hi,#f7f2e8)}.ds-core__seg.is-empty>span{color:var(--ink-soft,#55534d);font-weight:600;background:transparent}"
+    },
+    {
+      "name": "Medidor de profundidad",
+      "kind": "custom",
+      "refersTo": "gauge",
+      "description": "Riel fijo de navegación: segmentos de sedimento por sección y taladro de señal con lectura en metros.",
+      "html": "<div class=\"ds-gauge\"><a class=\"ds-gauge__seg\" style=\"background:var(--paper,#efe7d6)\" href=\"#\"><span>Inicio</span></a><a class=\"ds-gauge__seg\" style=\"background:var(--litho-interfaz) var(--sand,#d6b47c)\" href=\"#\"><span>Sobre mí</span></a><a class=\"ds-gauge__seg\" style=\"background:var(--litho-api) var(--clay,#a5603d)\" href=\"#\"><span>Proyectos</span></a><div class=\"ds-gauge__drill\"><span>−128 m</span></div></div>",
+      "css": ".ds-gauge{position:relative;display:flex;flex-direction:column;width:64px;height:360px;background:var(--paper,#efe7d6);border-right:1.5px solid var(--ink,#26292b)}.ds-gauge__seg{position:relative;flex:1;border-bottom:1px solid var(--ink,#26292b)}.ds-gauge__seg span{position:absolute;top:14px;left:50%;translate:-50% 0;writing-mode:vertical-rl;rotate:180deg;padding:8px 4px;background:var(--paper,#efe7d6);border:1px solid var(--ink,#26292b);border-radius:2px;color:var(--ink,#26292b);font:700 11px/1 var(--font-sans,'Public Sans',sans-serif);letter-spacing:.08em;text-transform:uppercase;white-space:nowrap;transition:background-color 200ms ease,color 200ms ease}.ds-gauge__seg:hover span{background:var(--ink,#26292b);color:var(--paper,#efe7d6)}.ds-gauge__seg:focus-visible{outline:2px solid var(--signal,#b93d12);outline-offset:-2px}.ds-gauge__drill{position:absolute;left:0;right:0;top:58%;height:30px;pointer-events:none}.ds-gauge__drill::before{content:'';position:absolute;left:-2px;right:-10px;top:50%;height:3px;margin-top:-1.5px;background:var(--signal,#b93d12)}.ds-gauge__drill span{position:absolute;left:6px;right:6px;top:50%;translate:0 -50%;padding:4px 0;background:var(--signal,#b93d12);color:var(--paper-hi,#f7f2e8);border-radius:2px;font:700 11px/1 var(--font-display,'Archivo',sans-serif);font-variant-numeric:tabular-nums;text-align:center}"
+    }
+  ],
+  "narrative": {
+    "northStar": "El testigo de perforación",
+    "overview": "La página es una perforación. Un perfil Full-Stack + Cloud se dibuja como una columna estratigráfica de servicio geológico: la interfaz en la superficie, la API y los datos debajo, la infraestructura en AWS como roca madre. Todo el sistema sale de ese papel de levantamiento: fondo de papel crema, tinta basalto, cuatro sedimentos planos con su simbología litológica (puntos, rayas, líneas, uves) y una sola señal naranja que solo aparece donde hay acción o donde está el taladro.\n\nLas secciones son estratos que se oscurecen al bajar (papel, arena, arcilla, pizarra, basalto), y un medidor de profundidad fijo en el borde izquierdo convierte el scroll en metros perforados. Cada proyecto lleva un testigo: una barra de cuatro capas que dice qué partes del stack atraviesa. La profundidad visual nunca viene de sombras ni degradados; viene de capas planas superpuestas, bordes de tinta de 1.5px y el cambio de tono del suelo. Los números son unidades físicas (metros, años, conteos), no métricas de vanidad.\n\nEl tono es de plano técnico rotulado con claridad: denso, legible, de esquinas casi rectas. La metáfora nunca reemplaza la palabra normal; cada capa dice qué es en lenguaje llano para que un dueño de negocio la entienda igual que un reclutador técnico.",
+    "keyCharacteristics": [
+      "Papel de levantamiento (#efe7d6) y tinta basalto como base; secciones teñidas como estratos que se oscurecen hacia la roca madre.",
+      "Cuatro sedimentos fijos con simbología litológica, siempre en el mismo orden: Interfaz (arena), API (arcilla), Datos (pizarra), Nube (basalto).",
+      "Un único naranja de señal para acciones, foco, selección y el taladro.",
+      "Profundidad por superposición plana y bordes de tinta; sin sombras de elevación, sin degradados.",
+      "Archivo para titulares, botones y escalas; Public Sans para lectura y rótulos en mayúsculas.",
+      "Movimiento geológico: sedimentación una sola vez al cargar, testigos que se perforan al entrar en pantalla."
+    ],
+    "rules": [
+      {
+        "name": "The One Signal Rule",
+        "body": "El naranja de señal marca acción o profundidad actual, nada más. Si un elemento no se pulsa, no recibe foco ni es el taladro, no es naranja.",
+        "section": "colors"
+      },
+      {
+        "name": "The Fixed Strata Rule",
+        "body": "Arena, arcilla, pizarra y basalto significan Interfaz, API, Datos y Nube, en ese orden de arriba abajo, siempre con su trama. No se reutilizan como colores decorativos de categoría.",
+        "section": "colors"
+      },
+      {
+        "name": "The Physical Numbers Rule",
+        "body": "Toda cifra visible es una unidad de escala (metros, años, número de testigo, caracteres restantes) y se compone con `font-variant-numeric: tabular-nums`. No hay contadores de vanidad.",
+        "section": "typography"
+      },
+      {
+        "name": "The Sans Caps Rule",
+        "body": "Los rótulos en mayúsculas van en Public Sans, nunca en Archivo, para mantener el espaciado parejo a 11–12px.",
+        "section": "typography"
+      },
+      {
+        "name": "The Papercut Rule",
+        "body": "Una capa se separa de la de abajo por tono y por un borde de tinta, nunca por una sombra difusa o un desenfoque.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** reservar el naranja de señal (#b93d12) para acciones, foco, selección y el taladro; usar signal-light (#f08a5d) cuando el acento cae sobre un suelo oscuro.",
+      "**Do** aplicar cada sedimento con su trama litológica y en el orden fijo Interfaz, API, Datos, Nube.",
+      "**Do** separar capas con bordes de tinta de 1.5px y cambio de tono, y dividir dentro de una capa con 1px o la línea de tinta.",
+      "**Do** componer toda cifra como unidad física con cifras tabulares.",
+      "**Do** rotular cada capa también en lenguaje llano (qué tecnologías, qué hace).",
+      "**Do** limitar el movimiento a sedimentación y perforación de una sola vez, con `cubic-bezier(0.23, 1, 0.32, 1)`, y anularlo con `prefers-reduced-motion`.",
+      "**Do** mantener 4px de radio en controles y contenedores, 2px en piezas de rotulación."
+    ],
+    "donts": [
+      "**Don't** usar sombras proyectadas, desenfoques ni degradados para dar profundidad; `box-shadow` solo como anillo o subrayado funcional.",
+      "**Don't** usar el naranja de señal para decoración, categorías o fondos de sección.",
+      "**Don't** reutilizar arena, arcilla, pizarra o basalto como colores de categoría ajenos a las capas del stack.",
+      "**Don't** volver al hero centrado sobre una fila de tarjetas ni al tema oscuro con acento neón.",
+      "**Don't** mostrar métricas, clientes o testimonios que no existan; los números son escala, no prueba social.",
+      "**Don't** componer rótulos en mayúsculas en Archivo; van en Public Sans."
+    ]
+  }
+}

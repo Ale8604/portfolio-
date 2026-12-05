@@ -1,0 +1,11 @@
+{
+ "page": null,
+ "url": "http://localhost:3300/",
+ "root": null,
+ "kind": "service",
+ "category": "desarrollo web full-stack y cloud",
+ "primary": "Enviar un mensaje",
+ "rounds": 3,
+ "start": "2026-11-29T01:52:03.334Z",
+ "by": "gate.mjs --start"
+}

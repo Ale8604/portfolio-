@@ -1,1 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#0b0d10"/><text x="32" y="42" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="26" font-weight="700" fill="#5eead4">AS</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#141413"/>
+  <g transform="translate(7 5) scale(0.44)">
+    <polygon points="15,100 34,100 66,26 56,15" fill="#f2ebdd"/>
+    <line x1="37" y1="74" x2="84" y2="74" stroke="#f2ebdd" stroke-width="8"/>
+    <path d="M84 34 C86 13 63 4 57 19 L94 98 C99 111 87 119 72 116 C62 115 56 110 52 104" fill="none" stroke="#f2ebdd" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="99" y="104" width="13" height="13" fill="#3d68f0"/>
+  </g>
+</svg>

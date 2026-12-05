@@ -1,10 +1,11 @@
 import { useEffect, useState } from "react";
 import { FiMenu, FiX } from "react-icons/fi";
+import Logo from "./Logo.jsx";
 
 const links = [
-  { id: "sobre-mi", label: "Sobre mí" },
   { id: "proyectos", label: "Proyectos" },
-  { id: "stack", label: "Stack" },
+  { id: "cloud", label: "Cloud" },
+  { id: "stack", label: "Herramientas" },
   { id: "contacto", label: "Contacto" },
 ];
 
@@ -42,11 +43,11 @@ export default function Navbar() {
   }, [open]);
 
   return (
-    <header className={`nav ${scrolled ? "nav--scrolled" : ""}`}>
-      <div className="container nav__inner">
+    <header className={`nav ${scrolled ? "nav--scrolled" : ""} ${open ? "nav--open" : ""}`}>
+      <div className="wrap nav__inner">
         <a href="#inicio" className="nav__brand" onClick={() => setOpen(false)}>
-          <span className="nav__mark">AS</span>
-          <span className="nav__name">Alejandro Sotelo</span>
+          <Logo className="nav__mark" />
+          Alejandro Sotelo
         </a>
 
         <nav aria-label="Principal">
@@ -56,6 +57,7 @@ export default function Navbar() {
                 <a
                   href={`#${l.id}`}
                   className={active === l.id ? "is-active" : ""}
+                  aria-current={active === l.id ? "location" : undefined}
                   onClick={() => setOpen(false)}
                 >
                   {l.label}
@@ -65,7 +67,7 @@ export default function Navbar() {
           </ul>
         </nav>
 
-        <a href="#contacto" className="btn btn--primary btn--sm nav__cta">Hablemos</a>
+        <a href="#contacto" className="btn btn--primary btn--sm nav__cta">Enviar un mensaje</a>
 
         <button
           className="nav__toggle"

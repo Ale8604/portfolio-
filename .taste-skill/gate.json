@@ -1,0 +1,237 @@
+{
+ "start": "2026-11-29T01:52:03.334Z",
+ "round": 3,
+ "idle": 0,
+ "errors": 3,
+ "status": "open",
+ "history": [
+  {
+   "at": "2026-11-29T01:59:48.818Z",
+   "mode": "manual",
+   "status": "fail",
+   "fails": 19,
+   "round": 1,
+   "reused": false,
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-11-29T02:08:32.181Z",
+   "mode": "manual",
+   "status": "fail",
+   "fails": 14,
+   "round": 2,
+   "reused": false,
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-11-29T02:16:47.742Z",
+   "mode": "manual",
+   "status": "open",
+   "fails": 3,
+   "round": 3,
+   "reused": false,
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-11-29T02:17:42.187Z",
+   "mode": "hook",
+   "host": "claude",
+   "decision": "allow",
+   "reason": "no build is active here",
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-11-29T05:28:45.180Z",
+   "mode": "hook",
+   "host": "claude",
+   "decision": "allow",
+   "reason": "no build is active here",
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-11-29T05:34:44.067Z",
+   "mode": "hook",
+   "host": "claude",
+   "decision": "allow",
+   "reason": "no build is active here",
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-12-05T05:08:28.217Z",
+   "mode": "hook",
+   "host": "claude",
+   "decision": "allow",
+   "reason": "no build is active here",
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-12-05T21:27:48.767Z",
+   "mode": "hook",
+   "host": "claude",
+   "decision": "allow",
+   "reason": "no build is active here",
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-12-05T21:31:03.619Z",
+   "mode": "hook",
+   "host": "claude",
+   "decision": "allow",
+   "reason": "no build is active here",
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-12-05T22:05:12.384Z",
+   "mode": "hook",
+   "host": "claude",
+   "decision": "allow",
+   "reason": "no build is active here",
+   "stopHookActive": false
+  }
+ ],
+ "max": 3,
+ "marker": {
+  "page": null,
+  "url": "http://localhost:3300/",
+  "root": null,
+  "kind": "service",
+  "category": "desarrollo web full-stack y cloud",
+  "primary": "Enviar un mensaje",
+  "rounds": 3,
+  "start": "2026-11-29T01:52:03.334Z",
+  "by": "gate.mjs --start"
+ },
+ "manual": true,
+ "roundKey": "28282cba39348e22:da39a3ee",
+ "roundFree": false,
+ "idleFree": false,
+ "blockKey": null,
+ "fp": "28282cba39348e22",
+ "page": "http://localhost:3300/",
+ "found": {
+  "fails": [
+   {
+    "check": "screen-height",
+    "where": "#cloud section.section.section--alt \"Infraestructura y automatización\"",
+    "msg": "915px, 1.02 screens; a section is exactly one or two (--h)",
+    "fix": "make the section exactly one or two screens (--h: 1 or 2)",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "layout",
+    "ids": [
+     "screen-height"
+    ],
+    "wheres": [
+     "#cloud section.section.section--alt \"Infraestructura y automatización\""
+    ]
+   },
+   {
+    "check": "screen-height",
+    "where": "#proyectos section.section \"Tiendas y sistemas en producción\"",
+    "msg": "2483px, 2.94 screens; a section is exactly one or two (--h), or on a phone at least one that its content fills",
+    "fix": "make the section exactly one or two screens (--h: 1 or 2)",
+    "widths": [
+     390
+    ],
+    "from": "layout",
+    "ids": [
+     "screen-height"
+    ],
+    "wheres": [
+     "#proyectos section.section \"Tiendas y sistemas en producción\""
+    ]
+   },
+   {
+    "check": "screen-height",
+    "where": "#inicios section.section \"Primeros proyectos, de 2022 a 20\"",
+    "msg": "1887px, 2.24 screens; a section is exactly one or two (--h), or on a phone at least one that its content fills",
+    "fix": "make the section exactly one or two screens (--h: 1 or 2)",
+    "widths": [
+     390
+    ],
+    "from": "layout",
+    "ids": [
+     "screen-height"
+    ],
+    "wheres": [
+     "#inicios section.section \"Primeros proyectos, de 2022 a 20\""
+    ]
+   }
+  ],
+  "warns": [
+   {
+    "check": "copy-stat-strip",
+    "msg": "stat strip x3",
+    "fix": "a strip only of figures the brief gives (a price, hours, a count); otherwise put each number in the sentence it proves, or leave it out (references/copy-tells.md)",
+    "widths": [],
+    "from": "copy",
+    "where": "copy x3: \"1 / 2 / 3 / 4 / 5 / 6\", \"1 / 2 / 3 / 4 / 5\", \"2023 / 2023 / 2022 / ...",
+    "exact": false
+   }
+  ],
+  "crashed": [
+   "consistency.mjs timed out"
+  ],
+  "seconds": {
+   "consistency": 420,
+   "layout": 38
+  }
+ },
+ "open": [
+  {
+   "check": "screen-height",
+   "where": "#cloud section.section.section--alt \"Infraestructura y automatización\"",
+   "msg": "915px, 1.02 screens; a section is exactly one or two (--h)",
+   "fix": "make the section exactly one or two screens (--h: 1 or 2)",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "layout",
+   "ids": [
+    "screen-height"
+   ],
+   "wheres": [
+    "#cloud section.section.section--alt \"Infraestructura y automatización\""
+   ]
+  },
+  {
+   "check": "screen-height",
+   "where": "#proyectos section.section \"Tiendas y sistemas en producción\"",
+   "msg": "2483px, 2.94 screens; a section is exactly one or two (--h), or on a phone at least one that its content fills",
+   "fix": "make the section exactly one or two screens (--h: 1 or 2)",
+   "widths": [
+    390
+   ],
+   "from": "layout",
+   "ids": [
+    "screen-height"
+   ],
+   "wheres": [
+    "#proyectos section.section \"Tiendas y sistemas en producción\""
+   ]
+  },
+  {
+   "check": "screen-height",
+   "where": "#inicios section.section \"Primeros proyectos, de 2022 a 20\"",
+   "msg": "1887px, 2.24 screens; a section is exactly one or two (--h), or on a phone at least one that its content fills",
+   "fix": "make the section exactly one or two screens (--h: 1 or 2)",
+   "widths": [
+    390
+   ],
+   "from": "layout",
+   "ids": [
+    "screen-height"
+   ],
+   "wheres": [
+    "#inicios section.section \"Primeros proyectos, de 2022 a 20\""
+   ]
+  }
+ ],
+ "waived": [],
+ "warnCount": 1,
+ "at": "2026-11-29T02:16:47.742Z",
+ "openTold": true
+}

@@ -1,32 +1,24 @@
 import Navbar from "./components/Navbar.jsx";
-import ScrollProgress from "./components/ScrollProgress.jsx";
 import Hero from "./components/Hero.jsx";
-import Marquee from "./components/Marquee.jsx";
-import About from "./components/About.jsx";
-import Stack from "./components/Stack.jsx";
 import Projects from "./components/Projects.jsx";
+import Cloud from "./components/Cloud.jsx";
+import Early from "./components/Early.jsx";
+import Stack from "./components/Stack.jsx";
 import Contact from "./components/Contact.jsx";
-import Footer from "./components/Footer.jsx";
-import useReveal from "./hooks/useReveal.js";
-import useSpotlight from "./hooks/useSpotlight.js";
 
 export default function App() {
-  useReveal();
-  useSpotlight();
   return (
     <>
-      <a className="skip-link" href="#inicio">Saltar al contenido</a>
-      <ScrollProgress />
+      <a className="skip-link" href="#proyectos">Saltar al contenido</a>
       <Navbar />
       <main>
         <Hero />
-        <Marquee />
-        <About />
         <Projects />
+        <Cloud />
+        <Early />
         <Stack />
-        <Contact />
       </main>
-      <Footer />
+      <Contact />
     </>
   );
 }

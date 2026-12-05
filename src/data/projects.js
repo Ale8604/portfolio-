@@ -5,6 +5,11 @@ import sabujcha from "../assets/projects/sabujcha.webp";
 import ainoaCaps from "../assets/projects/ainoa-caps.webp";
 import blablaStore from "../assets/projects/blabla-store.webp";
 import tetris from "../assets/projects/tetris.webp";
+import clickTech from "../assets/projects/click-tech.webp";
+import terralicores from "../assets/projects/terralicores.webp";
+import cineJuntos from "../assets/projects/cine-juntos.webp";
+import sotechGroup from "../assets/projects/sotech-group.webp";
+import web3d from "../assets/projects/web-3d.webp";
 
 /**
  * category:
@@ -21,6 +26,24 @@ import tetris from "../assets/projects/tetris.webp";
  *  - code: fragmento de código ilustrativo, se muestra en una ventana de editor
  */
 export const projects = [
+  {
+    id: "sotech-group",
+    title: "Sotech Group",
+    category: "fullstack",
+    year: 2026,
+    summary:
+      "Mi empresa: agentes de ventas con IA para WhatsApp y páginas web para negocios. El agente atiende, recomienda productos y vende a cualquier hora; un mismo servidor da servicio a varios negocios, cada uno con su número y su panel. BlaBla Store es el primer cliente.",
+    highlights: [
+      "Claude (Anthropic) conectado a la API oficial de WhatsApp Cloud de Meta",
+      "Servidor multi-negocio en AWS Lightsail con HTTPS, panel por negocio y tokens cifrados",
+      "El negocio se activa y paga desde el panel, y el agente se arma solo con su catálogo",
+    ],
+    stack: ["Node.js", "Claude API", "WhatsApp Cloud API", "AWS Lightsail", "Wompi"],
+    image: sotechGroup,
+    demo: "https://sotechgroup.net",
+    repo: null,
+    private: true,
+  },
   {
     id: "blabla-store",
     title: "BlaBla Store",
@@ -58,6 +81,7 @@ export const projects = [
   return aplicarDescuento(base, p.descuento);
 }`,
     stack: ["TypeScript", "React", "Supabase", "PostgreSQL"],
+    image: clickTech,
     demo: null,
     repo: null,
     private: true,
@@ -81,6 +105,7 @@ export const projects = [
   await tx.registrarVenta(caja, item);
 });`,
     stack: ["TypeScript", "React", "Vite", "Fastify", "PostgreSQL"],
+    image: terralicores,
     demo: null,
     repo: null,
     private: true,
@@ -145,6 +170,23 @@ resource "aws_instance" "web" {
     repo: "https://github.com/Ale8604/terraform_cloub",
   },
   {
+    id: "web-3d",
+    title: "Web 3D interactiva",
+    category: "fullstack",
+    year: 2026,
+    summary:
+      "Página de estudio con una escena 3D en tiempo real que la cámara recorre con el scroll: teclas que forman un anillo, cadenas que se arman eslabón por eslabón y tarjetas flotando. Los modelos los hice en Blender.",
+    highlights: [
+      "Escena única en three.js con mallas instanciadas para cientos de piezas",
+      "Modelos y renders hechos en Blender con scripts de Python",
+      "Interacción con el mouse y un recorrido de cámara ligado al scroll",
+    ],
+    stack: ["three.js", "Blender", "JavaScript", "WebGL"],
+    image: web3d,
+    demo: null,
+    repo: null,
+  },
+  {
     id: "cine-juntos",
     title: "Cine Juntos",
     category: "fullstack",
@@ -166,6 +208,7 @@ ws.on("play", ({ t }) => {
   video.play();
 });`,
     stack: ["JavaScript", "Chrome Extension", "WebSockets", "WebRTC", "Node.js"],
+    image: cineJuntos,
     demo: null,
     repo: null,
   },
