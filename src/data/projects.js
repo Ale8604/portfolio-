@@ -82,7 +82,7 @@ export const projects = [
 }`,
     stack: ["TypeScript", "React", "Supabase", "PostgreSQL"],
     image: clickTech,
-    demo: null,
+    demo: "https://click-tech-demo.vercel.app",
     repo: null,
     private: true,
   },
@@ -183,7 +183,7 @@ resource "aws_instance" "web" {
     ],
     stack: ["three.js", "Blender", "JavaScript", "WebGL"],
     image: web3d,
-    demo: null,
+    demo: "https://web-3d-interactiva.vercel.app",
     repo: null,
   },
   {
