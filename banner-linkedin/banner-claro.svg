@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1584" height="396" viewBox="0 0 1584 396">
+<defs><pattern id="g" width="44" height="44" patternUnits="userSpaceOnUse"><path d="M44 0H0V44" fill="none" stroke="#e6dcc8" stroke-width="1"/></pattern>
+<radialGradient id="r" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#3d68f0" stop-opacity="0.1"/><stop offset="1" stop-color="#3d68f0" stop-opacity="0"/></radialGradient>
+<radialGradient id="v" cx="50%" cy="50%" r="75%"><stop offset=".45" stop-color="#f2ebdd" stop-opacity="0"/><stop offset="1" stop-color="#f2ebdd" stop-opacity="1"/></radialGradient></defs>
+<rect width="1584" height="396" fill="#f2ebdd"/><rect width="1584" height="396" fill="url(#g)"/>
+<ellipse cx="792.0" cy="198.0" rx="420" ry="230" fill="url(#r)"/><rect width="1584" height="396" fill="url(#v)"/>
+<line x1="462.0" y1="198.0" x2="642.0" y2="198.0" stroke="#141413" stroke-opacity=".35" stroke-width="1.5"/>
+<line x1="942.0" y1="198.0" x2="1122.0" y2="198.0" stroke="#141413" stroke-opacity=".35" stroke-width="1.5"/>
+<g transform="translate(685.2 89.4) scale(1.7797)"><polygon points="17,100 31,100 63,24 56,17" fill="#141413"/>
+<line x1="37" y1="74" x2="83" y2="74" stroke="#141413" stroke-width="4.5"/>
+<path d="M83 33 C85 14 64 6 58 20 L94 98 C99 110 88 118 74 116 C64 115 58 111 54 106" fill="none" stroke="#141413" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="98" y="107" width="8" height="8" fill="#3d68f0"/></g></svg>

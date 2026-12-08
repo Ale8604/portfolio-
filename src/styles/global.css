@@ -198,6 +198,7 @@ a.link--solid:hover { background: var(--accent); border-color: var(--accent); co
 .nav__inner { display: flex; align-items: center; gap: 28px; }
 .nav__brand {
   display: flex;
+  white-space: nowrap;
   align-items: center;
   gap: 12px;
   margin-right: auto;
@@ -693,6 +694,46 @@ a.link--solid:hover { background: var(--accent); border-color: var(--accent); co
 
 @media (max-width: 480px) {
   .wrap { width: min(100% - 32px, var(--wrap)); }
+}
+
+/* tablet y pantallas bajas: sin alturas mínimas de pantalla completa (dejaban huecos) */
+@media (max-width: 1023px), (max-height: 520px) {
+  .section { min-height: 0; }
+  .closing { min-height: 0; }
+}
+
+/* celular horizontal: el hero se acomoda al contenido y deja la escena a la derecha */
+@media (max-height: 520px) and (orientation: landscape) {
+  .hero { height: auto; min-height: 100svh; align-items: flex-start; padding-bottom: 32px; }
+  .hero__inner { padding-top: calc(var(--nav-h) + 16px); }
+  .hero__text { max-width: 54%; }
+  .hero__title { font-size: clamp(30px, 4.6vw, 44px); margin-bottom: 14px; }
+  .hero__lead { font-size: 16px; margin-bottom: 20px; }
+  .hero__fact { margin-top: 18px; }
+  .section { padding: 88px 0 56px; }
+}
+
+/* celular: la escena queda fija de fondo y la cámara gira con el scroll */
+@media (max-width: 800px), (pointer: coarse) and (max-height: 520px) {
+  .glass.glass--scroll {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100lvh;
+    z-index: 0;
+  }
+  .glass--scroll::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(242, 235, 221, var(--veil, 0));
+    pointer-events: none;
+  }
+  .hero { background: transparent; }
+  main > .section, .closing { position: relative; z-index: 1; background: transparent; }
+  .section--alt { background: rgba(233, 224, 205, 0.5); }
+  .section__head, .contact__intro { text-shadow: 0 1px 12px rgba(242, 235, 221, 0.9); }
 }
 
 @media (prefers-reduced-motion: reduce) {
