@@ -659,22 +659,54 @@ a.link--solid:hover { background: var(--accent); border-color: var(--accent); co
 @media (max-width: 800px) {
   .nav__toggle { display: grid; }
   .nav__cta { display: none; }
+  /* en celular el header va sólido y sin desenfoque: el desenfoque sobre la
+     escena 3D cuesta mucho y además encerraba el menú (lo dejaba sin alto) */
+  .nav--scrolled, .nav--open {
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+    background: var(--bg);
+  }
+  .nav--open { background: var(--bg); box-shadow: none; }
+  .nav__brand { font-size: 16px; gap: 10px; min-width: 0; }
+  .nav__mark { width: 26px; height: 30px; }
   .nav__links {
-    position: fixed;
-    inset: var(--nav-h) 0 0 0;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    height: calc(100dvh - var(--nav-h));
+    overflow-y: auto;
+    overscroll-behavior: contain;
     flex-direction: column;
     gap: 0;
-    padding: 12px 24px;
+    padding: 8px 24px calc(24px + env(safe-area-inset-bottom));
     background: var(--bg);
+    border-top: 1px solid var(--line);
     opacity: 0;
     visibility: hidden;
     transform: translateY(-6px);
     transition: opacity 200ms ease, transform 250ms var(--ease), visibility 0s 250ms;
   }
   .nav__links.is-open { opacity: 1; visibility: visible; transform: none; transition: opacity 200ms ease, transform 250ms var(--ease); }
-  .nav__links a { padding: 20px 0; font: 600 24px/1 var(--font-display); color: var(--ink); border-bottom: 1px solid var(--line); }
+  .nav__links a {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 64px;
+    padding: 0;
+    font: 600 26px/1 var(--font-display);
+    letter-spacing: -0.02em;
+    color: var(--ink);
+    border-bottom: 1px solid var(--line);
+  }
+  .nav__links a::before { content: "→"; order: 2; font: 400 20px/1 var(--font-sans); color: var(--line-strong); }
+  .nav__links.is-open li { animation: enter 450ms var(--ease) both; }
+  .nav__links.is-open li:nth-child(2) { animation-delay: 40ms; }
+  .nav__links.is-open li:nth-child(3) { animation-delay: 80ms; }
+  .nav__links.is-open li:nth-child(4) { animation-delay: 120ms; }
   .nav__links a::after { display: none; }
   .nav__links a.is-active { color: var(--accent); }
+  .nav__links a.is-active::before { color: var(--accent); }
 
   .hero { align-items: flex-start; height: 100svh; min-height: 0; padding-bottom: 0; }
   .hero__inner { padding-top: calc(var(--nav-h) + 20px); }
