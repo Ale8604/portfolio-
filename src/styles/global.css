@@ -62,6 +62,8 @@
   --nav-h: 72px;
   --wrap: 1200px;
   --ease: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-io: cubic-bezier(0.77, 0, 0.175, 1);
+  --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
   --shadow: 0 1px 2px rgba(40, 30, 10, 0.06), 0 12px 32px -14px rgba(40, 30, 10, 0.2);
   --shadow-lift: 0 2px 4px rgba(40, 30, 10, 0.06), 0 22px 44px -18px rgba(40, 30, 10, 0.3);
 }
@@ -237,14 +239,30 @@ a.link--solid:hover { background: var(--accent); border-color: var(--accent); co
   place-items: center;
   width: 44px;
   height: 44px;
-  border: 1px solid var(--line-strong);
-  border-radius: 12px;
-  background: var(--surface);
+  margin-right: -10px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
   color: var(--ink);
-  font-size: 20px;
   cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  transition: transform 160ms var(--ease), background-color 200ms ease;
 }
-.nav__toggle:active { transform: scale(0.95); }
+.nav__toggle:active { transform: scale(0.94); background: rgba(23, 22, 20, 0.06); }
+.nav__burger { position: relative; display: block; width: 24px; height: 12px; }
+.nav__burger i {
+  position: absolute;
+  right: 0;
+  height: 2px;
+  border-radius: 2px;
+  background: currentColor;
+  transition: transform 380ms var(--ease-io), width 380ms var(--ease-io), background-color 250ms ease;
+}
+.nav__burger i:first-child { top: 0; width: 24px; }
+.nav__burger i:last-child { bottom: 0; width: 14px; background: var(--accent); }
+.nav--open .nav__burger i { width: 22px; }
+.nav--open .nav__burger i:first-child { transform: translateY(5px) rotate(45deg); }
+.nav--open .nav__burger i:last-child { transform: translateY(-5px) rotate(-45deg); background: currentColor; }
 
 /* =========================================================
    Hero con escena de vidrio
@@ -682,12 +700,29 @@ a.link--solid:hover { background: var(--accent); border-color: var(--accent); co
     padding: 8px 24px calc(24px + env(safe-area-inset-bottom));
     background: var(--bg);
     border-top: 1px solid var(--line);
-    opacity: 0;
     visibility: hidden;
-    transform: translateY(-6px);
-    transition: opacity 200ms ease, transform 250ms var(--ease), visibility 0s 250ms;
+    clip-path: inset(0 0 100% 0);
+    transition: clip-path 320ms var(--ease-drawer), visibility 0s 320ms;
   }
-  .nav__links.is-open { opacity: 1; visibility: visible; transform: none; transition: opacity 200ms ease, transform 250ms var(--ease); }
+  .nav__links.is-open {
+    visibility: visible;
+    clip-path: inset(0 0 0 0);
+    transition: clip-path 480ms var(--ease-drawer), visibility 0s;
+  }
+  .nav__links li {
+    opacity: 0;
+    transform: translateY(14px);
+    transition: opacity 160ms ease, transform 200ms var(--ease);
+  }
+  .nav__links.is-open li {
+    opacity: 1;
+    transform: none;
+    transition: opacity 420ms var(--ease), transform 520ms var(--ease);
+    transition-delay: calc(120ms + var(--n, 0) * 55ms);
+  }
+  .nav__links li:nth-child(2) { --n: 1; }
+  .nav__links li:nth-child(3) { --n: 2; }
+  .nav__links li:nth-child(4) { --n: 3; }
   .nav__links a {
     display: flex;
     align-items: center;
@@ -698,12 +733,13 @@ a.link--solid:hover { background: var(--accent); border-color: var(--accent); co
     letter-spacing: -0.02em;
     color: var(--ink);
     border-bottom: 1px solid var(--line);
+    transition: color 200ms ease;
   }
-  .nav__links a::before { content: "→"; order: 2; font: 400 20px/1 var(--font-sans); color: var(--line-strong); }
-  .nav__links.is-open li { animation: enter 450ms var(--ease) both; }
-  .nav__links.is-open li:nth-child(2) { animation-delay: 40ms; }
-  .nav__links.is-open li:nth-child(3) { animation-delay: 80ms; }
-  .nav__links.is-open li:nth-child(4) { animation-delay: 120ms; }
+  .nav__links a::before {
+    content: "→"; order: 2; font: 400 20px/1 var(--font-sans); color: var(--line-strong);
+    transition: transform 250ms var(--ease), color 200ms ease;
+  }
+  .nav__links a:active::before { transform: translateX(4px); color: var(--accent); }
   .nav__links a::after { display: none; }
   .nav__links a.is-active { color: var(--accent); }
   .nav__links a.is-active::before { color: var(--accent); }
@@ -768,7 +804,23 @@ a.link--solid:hover { background: var(--accent); border-color: var(--accent); co
   .section__head, .contact__intro { text-shadow: 0 1px 12px rgba(242, 235, 221, 0.9); }
 }
 
+/* =========================================================
+   Apariciones al hacer scroll (la clase .reveal la pone useReveal)
+   ========================================================= */
+.reveal {
+  opacity: 0;
+  translate: 0 22px;
+  transition:
+    opacity 700ms var(--ease),
+    translate 900ms var(--ease),
+    transform 250ms var(--ease),
+    box-shadow 250ms ease;
+  transition-delay: calc(var(--i, 0) * 80ms), calc(var(--i, 0) * 80ms), 0s, 0s;
+}
+.reveal.is-in { opacity: 1; translate: 0 0; }
+
 @media (prefers-reduced-motion: reduce) {
+  .reveal { translate: none; }
   *, *::before, *::after {
     animation-duration: 0.01ms !important;
     animation-delay: 0ms !important;

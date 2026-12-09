@@ -1,5 +1,4 @@
 import { useEffect, useState } from "react";
-import { FiMenu, FiX } from "react-icons/fi";
 import Logo from "./Logo.jsx";
 
 const links = [
@@ -76,7 +75,7 @@ export default function Navbar() {
           aria-controls="menu"
           onClick={() => setOpen((o) => !o)}
         >
-          {open ? <FiX /> : <FiMenu />}
+          <span className="nav__burger" aria-hidden="true"><i /><i /></span>
         </button>
       </div>
     </header>
